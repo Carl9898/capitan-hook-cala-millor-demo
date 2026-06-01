@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Capitan Hook · Strand-Bar · Cala Millor</title>
+<meta name="description" content="Strand-Bar Capitan Hook en Cala Millor. Tapas, cocktails, vistas al mar. Paseig de la Mar." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Capitan Hook Cala Millor">
+      <span class="brand-name">Capitan <em>Hook</em></span>
+      <span class="brand-sub">Strand-Bar · Cala Millor</span>
+    </a>
+
+    <nav class="nav-main" aria-label="Main navigation">
+      <a href="#empfehlungen" data-i18n="nav.menu">Recomendaciones</a>
+      <a href="#eindruecke" data-i18n="nav.gallery">Imágenes</a>
+      <a href="#historia" data-i18n="nav.story">Sobre nosotros</a>
+      <a href="#visitanos" data-i18n="nav.visit">Visita</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button data-lang="es" class="lang-btn is-active">ES</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+        <button data-lang="de" class="lang-btn">DE</button>
+      </div>
+      <a href="tel:+34971813107" class="btn btn-primary btn-reserve" data-i18n="cta.reserve">Reservar</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Cala Millor · Mallorca</p>
+    <h1 class="hero-title" data-i18n="hero.title">Vistas al mar.<br/>Tapas. Cocktails.</h1>
+    <p class="hero-sub" data-i18n="hero.sub">Strand-Bar en primera línea de la playa de Cala Millor — calamares fritos, sangría fría, Aperol Spritz y vistas al Mediterráneo. Abierto todos los días.</p>
+    <div class="hero-cta">
+      <a href="tel:+34971813107" class="btn btn-primary" data-i18n="hero.reserve">Llamar para reservar</a>
+      <a href="tel:+34971813107" class="btn btn-ghost" data-i18n="hero.call">Llamar</a>
+    </div>
+    <div class="hero-meta">
+      <span data-i18n="hero.hours">Abierto todos los días · 12:00 – 23:00</span>
+      <span class="dot">·</span>
+      <span class="rating" data-i18n="hero.rating">★ 4,2 · 1.192 reseñas en Google</span>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="historia">
+  <div class="container story-grid">
+    <div class="story-text">
+      <p class="kicker" data-i18n="story.kicker">Sobre nosotros</p>
+      <h2 data-i18n="story.title">Pies en la arena, copa en la mano.</h2>
+      <p data-i18n="story.p1">Capitan Hook es la strand-bar de Cala Millor — terraza al borde del Mediterráneo, música, sol y la mejor sangría del paseo. Para una cerveza al sol, un Aperol al atardecer o una cena de tapas con los amigos.</p>
+      <p data-i18n="story.p2">Calamares fritos, pizza, poke, patatas bravas, mojitos, vino y cócteles. Sencillo, fresco, sin complicaciones. Vista directa al mar, atención de toda la vida.</p>
+    </div>
+    <ul class="story-stats">
+      <li><strong>4,2 ★</strong><span data-i18n="story.statRating">1.192 reseñas Google</span></li>
+      <li><strong>10–20 €</strong><span data-i18n="story.statPrice">por persona</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="gallery" id="eindruecke">
+  <div class="container">
+    <header class="section-head">
+      <p class="kicker" data-i18n="gallery.kicker">Imágenes</p>
+      <h2 data-i18n="gallery.title">Así es Capitan Hook.</h2>
+    </header>
+    <div class="gallery-grid">
+      <figure class="gallery-item gallery-item--big">
+        <img src="https://images.unsplash.com/photo-1535007813616-79dc02ba4021?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Beach bar with sea view" loading="lazy">
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1542528180-a1208c5169a5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Aperol Spritz" loading="lazy">
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1599909533736-a37d5b2c80e8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Calamares fritos" loading="lazy">
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1437846972679-9e6e537be46e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Terraza" loading="lazy">
+      </figure>
+    </div>
+    <p class="menu-note" data-i18n="gallery.note">Imágenes de muestra — las cambiamos por fotos reales de vuestros platos y del local a petición.</p>
+  </div>
+</section>
+
+<section class="menu" id="empfehlungen">
+  <div class="container">
+    <header class="section-head">
+      <p class="kicker" data-i18n="menu.kicker">Recomendaciones</p>
+      <h2 data-i18n="menu.title">Lo que más gusta a nuestros clientes.</h2>
+    </header>
+
+    <div class="rec-grid" id="recGrid"></div>
+
+    <p class="menu-note" data-i18n="menu.note">La carta completa y los cócteles del día están en el local.</p>
+  </div>
+</section>
+
+<section class="visit" id="visitanos">
+  <div class="container visit-grid">
+    <div class="visit-info">
+      <p class="kicker" data-i18n="visit.kicker">Visita</p>
+      <h2 data-i18n="visit.title">Paseig de la Mar — Cala Millor</h2>
+
+      <div class="info-block">
+        <p class="info-label" data-i18n="visit.hoursLabel">Horario</p>
+        <p data-i18n="visit.hoursMain">Todos los días · 12:00 – 23:00</p>
+        <p class="muted" data-i18n="visit.hoursNote">Horario actualizado en Google Maps. Bar de playa con terraza.</p>
+      </div>
+
+      <div class="info-block">
+        <p class="info-label" data-i18n="visit.addressLabel">Dirección</p>
+        <p>Paseig de la Mar, esquina Carrer Dofí<br/>07560 Cala Millor · Mallorca</p>
+      </div>
+
+      <div class="info-block">
+        <p class="info-label" data-i18n="visit.contactLabel">Contacto</p>
+        <p><a href="tel:+34971813107">+34 971 81 31 07</a></p>
+      </div>
+
+      <div class="visit-cta">
+        <a href="tel:+34971813107" class="btn btn-primary" data-i18n="visit.callCta">Llamar para reservar</a>
+      </div>
+    </div>
+
+    <div class="visit-map">
+      <iframe
+        src="https://www.google.com/maps?q=Capitan+Hook,+Paseig+de+la+Mar,+Cala+Millor&z=16&output=embed"
+        title="Capitan Hook — Paseig de la Mar, Cala Millor"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-name">Capitan <em>Hook</em></p>
+      <p class="footer-tag" data-i18n="footer.tag">Strand-Bar · Cocktails · Cala Millor</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <p class="footer-label" data-i18n="footer.findUs">Dónde estamos</p>
+        <p>Paseig de la Mar<br/>07560 Cala Millor</p>
+      </div>
+      <div>
+        <p class="footer-label" data-i18n="footer.hours">Horario</p>
+        <p data-i18n="footer.hoursLine">Todos los días · 12:00 – 23:00</p>
+      </div>
+      <div>
+        <p class="footer-label" data-i18n="footer.contact">Contacto</p>
+        <p><a href="tel:+34971813107">+34 971 81 31 07</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Capitan Hook · Cala Millor</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
