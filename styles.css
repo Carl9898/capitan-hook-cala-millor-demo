@@ -102,7 +102,7 @@ button{font:inherit;cursor:pointer;border:0;background:none}
 }
 .hero-bg{
   position:absolute;inset:0;z-index:0;
-  background-image:url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=80");
+  background-image:url("https://images.unsplash.com/photo-1534080564583-6be75777b70a?auto=format&fit=crop&w=2000&q=80");
   background-size:cover;background-position:center;
 }
 .hero-overlay{
